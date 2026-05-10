@@ -8,7 +8,7 @@ Clicking the image enlarges it; clicking the caption bar shrinks it back.  The c
 
 Open `ImageViewerComponent.html` in a browser to see the component floating beside body text with full zoom interaction.
 
-![ImageViewerComponent demo](pictures/Helmet_CapeCod_2012.jpg)
+<img src="pictures/ImageViewerComponent.png" width="400" alt="ImageViewerComponent demo">
 
 ## Installation
 
